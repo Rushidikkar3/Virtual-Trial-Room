@@ -1,0 +1,11 @@
+*.pt
+*.weights
+*.onnx
+*.mp4
+*.avi
+__pycache__/
+*.pkl
+*.pickle
+*.zip
+*.rar
+*.DS_Store

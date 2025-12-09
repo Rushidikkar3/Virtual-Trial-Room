@@ -9,3 +9,5 @@ __pycache__/
 *.zip
 *.rar
 *.DS_Store
+.venv/
+runs/

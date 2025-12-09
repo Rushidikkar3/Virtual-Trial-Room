@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Product</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--===============================================================================================-->
+    <link rel="icon" type="image/png" href="static/images/icons/Try-Buy.png">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="static/vendor/bootstrap/css/bootstrap.min.css">
+    <!--===============================================================================================-->
+    <style>
+        body {
+            background: #f8f9fa;
+        }
+        .navbar {
+            margin-bottom: 20px;
+            background-color: #007bff;
+        }
+        .navbar a {
+            color: white !important;
+            font-weight: bold;
+        }
+        .product-grid {
+            margin-top: 20px;
+        }
+        .product-item {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .product-item img {
+            border: 2px solid transparent;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        .product-item img:hover {
+            transform: scale(1.05);
+            border-color: #007bff;
+        }
+        .product-radio {
+            display: none;
+        }
+        .product-radio:checked + img {
+            border-color: #007bff;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">Try-Buy</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="/index">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="tshirt">T-Shirts</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="trouser">Trousers</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="goggle">Goggles</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="image">Image</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="video">Video</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container product-grid">
+    <form action="" method="POST">
+        <div class="row">
+            <div class="col-sm-6 col-md-4 col-lg-3 product-item">
+                <label>
+                    <input type="radio" name="products" value="1" class="product-radio">
+                    <img src="static/images/goggles/1.png" alt="White T-Shirt for Man" class="img-fluid">
+                </label>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-lg-3 product-item">
+                <label>
+                    <input type="radio" name="products" value="2" class="product-radio">
+                    <img src="static/images/goggles/2.png" alt="Pink T-Shirt for Woman" class="img-fluid">
+                </label>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-lg-3 product-item">
+                <label>
+                    <input type="radio" name="products" value="3" class="product-radio">
+                    <img src="static/images/goggles/3.png" alt="Red T-Shirt for Man" class="img-fluid">
+                </label>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-lg-3 product-item">
+                <label>
+                    <input type="radio" name="products" value="4" class="product-radio">
+                    <img src="static/images/goggles/4.png" alt="Purple T-Shirt for Woman" class="img-fluid">
+                </label>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-lg-3 product-item">
+                <label>
+                    <input type="radio" name="products" value="5" class="product-radio">
+                    <img src="static/images/goggles/5.png" alt="Orange T-Shirt for Man" class="img-fluid">
+                </label>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-lg-3 product-item">
+                <label>
+                    <input type="radio" name="products" value="6" class="product-radio">
+                    <img src="static/images/goggles/6.png" alt="Golden One Piece" class="img-fluid">
+                </label>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-lg-3 product-item">
+                <label>
+                    <input type="radio" name="products" value="7" class="product-radio">
+                    <img src="static/images/goggles/7.png" alt="Light Pink Sport T-Shirt for Woman" class="img-fluid">
+                </label>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-lg-3 product-item">
+                <label>
+                    <input type="radio" name="products" value="8" class="product-radio">
+                    <img src="static/images/goggles/8.png" alt="Grey T-Shirt" class="img-fluid">
+                </label>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </div>
+    </form>
+</div>
+
+<script src="static/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
